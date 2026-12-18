@@ -37,14 +37,14 @@
 
 | Project | Focus | Status |
 |---|---|---|
-| [risk-metaheuristics](https://github.com/CyberSecurityDeveloper/risk-metaheuristics) | GA · ACO · GWO · PSO for optimal risk-response selection under budget | ✅ v0.1 |
-| [risk-network-sna](https://github.com/CyberSecurityDeveloper/risk-network-sna) | Social Network Analysis of interdependent risks and risk propagation | 🚧 |
-| [ml-risk-prediction](https://github.com/CyberSecurityDeveloper/ml-risk-prediction) | Explainable ML (SHAP) for project cost/schedule risk prediction | 🚧 |
-| [ai-risk-register](https://github.com/CyberSecurityDeveloper/ai-risk-register) | AI risk register aligned with NIST AI RMF, ISO/IEC 42001 and EU AI Act | 🚧 |
-| [monte-carlo-risk](https://github.com/CyberSecurityDeveloper/monte-carlo-risk) | Monte Carlo simulation for schedule and cost risk | 🚧 |
-| [fuzzy-risk-assessment](https://github.com/CyberSecurityDeveloper/fuzzy-risk-assessment) | Fuzzy FMEA, Fuzzy AHP and TOPSIS for risk prioritisation | 🚧 |
-| [ai-model-risk-audit](https://github.com/CyberSecurityDeveloper/ai-model-risk-audit) | Fairness, robustness and drift auditing of ML models | 🚧 |
-| [risk-dashboard](https://github.com/CyberSecurityDeveloper/risk-dashboard) | Interactive Streamlit dashboard unifying the toolkit | 🚧 |
+| [risk-metaheuristics](https://github.com/Risk-Analyst/risk-metaheuristics) | GA · ACO · GWO · PSO for optimal risk-response selection under budget | ✅ v0.1 |
+| [risk-network-sna](https://github.com/Risk-Analyst/risk-network-sna) | Social Network Analysis of interdependent risks and risk propagation | 🚧 |
+| [ml-risk-prediction](https://github.com/Risk-Analyst/ml-risk-prediction) | Explainable ML (SHAP) for project cost/schedule risk prediction | 🚧 |
+| [ai-risk-register](https://github.com/Risk-Analyst/ai-risk-register) | AI risk register aligned with NIST AI RMF, ISO/IEC 42001 and EU AI Act | 🚧 |
+| [monte-carlo-risk](https://github.com/Risk-Analyst/monte-carlo-risk) | Monte Carlo simulation for schedule and cost risk | 🚧 |
+| [fuzzy-risk-assessment](https://github.com/Risk-Analyst/fuzzy-risk-assessment) | Fuzzy FMEA, Fuzzy AHP and TOPSIS for risk prioritisation | 🚧 |
+| [ai-model-risk-audit](https://github.com/Risk-Analyst/ai-model-risk-audit) | Fairness, robustness and drift auditing of ML models | 🚧 |
+| [risk-dashboard](https://github.com/Risk-Analyst/risk-dashboard) | Interactive Streamlit dashboard unifying the toolkit | 🚧 |
 
 ## 🛠️ Toolbox
 
@@ -66,8 +66,8 @@
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=CyberSecurityDeveloper&show_icons=true&hide_border=true"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CyberSecurityDeveloper&layout=compact&hide_border=true"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Risk-Analyst&show_icons=true&hide_border=true"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Risk-Analyst&layout=compact&hide_border=true"/>
 </p>
 
 ---
