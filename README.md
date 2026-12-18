@@ -37,7 +37,7 @@
 
 | Project | Focus | Status |
 |---|---|---|
-| [risk-metaheuristics](https://github.com/Risk-Analyst/risk-metaheuristics) | GA · ACO · GWO · PSO for optimal risk-response selection under budget | ✅ v0.1 |
+| [risk-metaheuristics](https://github.com/Risk-Analyst/risk-metaheuristics) | GA · ACO · GWO · PSO for optimal risk-response selection under budget | ✅ v0.2 · ACO reaches 0.03% optimality gap |
 | [risk-network-sna](https://github.com/Risk-Analyst/risk-network-sna) | Social Network Analysis of interdependent risks and risk propagation | 🚧 |
 | [ml-risk-prediction](https://github.com/Risk-Analyst/ml-risk-prediction) | Explainable ML (SHAP) for project cost/schedule risk prediction | 🚧 |
 | [ai-risk-register](https://github.com/Risk-Analyst/ai-risk-register) | AI risk register aligned with NIST AI RMF, ISO/IEC 42001 and EU AI Act | 🚧 |
